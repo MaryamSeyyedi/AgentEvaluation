@@ -1,0 +1,6 @@
+langchain
+langchain-openai
+deepeval
+portalocker[win32]
+dotenv
+pydantic
