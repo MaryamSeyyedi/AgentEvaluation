@@ -3,7 +3,7 @@
 Implementation of an AI refund support agent, trace the tool_calls and evaluate the answers and the behavior with the help of DeepEval evaluation metrics:<br/>
     
 * Build tool using agent with system prompt, conversation memory and structured response
-* Define diferent scenarios and evaluation cases
+* Define different scenarios and evaluation cases
 * Capture the LangChain execution trces with DeepEval's CallbackHandler
 * Evaluate task completion, efficiency, planning, tool selection, arguments selection and answer correctness
 
@@ -51,7 +51,7 @@ python evaluations\all_evaluations.py
 
 ## Evaluation Metrics
 
-| Metric  | DeepEval Metric | Description | Args |
+| Metric  | DeepEval Metric | Args | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | Task Completion  | TaskCompletionMetric  | Task description + Execution trace  | Checks whether the agent has done the task under the predefined rules or not   |
 | Step Efficiency  | StepEfficiencyMetric  | Execution trace  | Checks whether the agent has taken unnecessary or redundant steps or not   |
