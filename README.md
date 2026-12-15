@@ -82,7 +82,7 @@ python evaluations\all_evaluations.py
 Evaluation results over 8 test cases (dataset.py)
 
 | Metric  | Average Score | Pass Rate |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | Task completion  | 0.92  | 87.50% |
 | Argument correctness  | 0.62  | 25.00% |
 | Step efficiency  | 0.97  | 87.50% |
